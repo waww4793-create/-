@@ -1,0 +1,8 @@
+{
+  "name": "HIGH SCHOOL FIGHTING",
+  "description": "لعبة قتال ثنائية الأبعاد بنمط Pixel Art تدور أحداثها داخل ثانوية كبيرة، مستوحاة من Tekken وStreet Fighter مع 14 شخصية و8 حلبات و5 أوضاع لعب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
